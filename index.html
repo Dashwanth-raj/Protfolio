@@ -3,218 +3,277 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Dashwanth Raj P — Data Analyst & Junior Data Scientist</title>
-<meta name="description" content="Dashwanth Raj P, Data Analyst & Junior Data Scientist from Hyderabad. Python, SQL, Power BI, Machine Learning. B.Tech CSE (Data Science), MVSR Engineering College, 2026.">
+<title>Dashwanth Raj P — I turn messy data into clear answers</title>
+<meta name="description" content="Dashwanth Raj P, Data Analyst & Junior Data Scientist, Hyderabad. Python, SQL, Power BI, ML. Voyage AI, Deep Sketch. Open to work, can join immediately.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,900;1,9..144,600&family=Space+Grotesk:wght@400;500;700&family=Caveat:wght@600&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#0b1020;--bg2:#111830;--card:#151d3a;--line:#26305c;--text:#eef1ff;--muted:#a7b0d8;--accent:#38bdf8;--accent2:#a78bfa;--green:#34d399}
+:root{--paper:#f6f1e7;--ink:#17203a;--muted:#5a637f;--orange:#ff5c28;--teal:#0e7c86;--yellow:#ffc53d;--pink:#ff8fab;--card:#fffdf7;--line:#17203a}
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{font-family:'Segoe UI',system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.65}
-a{color:var(--accent);text-decoration:none}
-a:hover{text-decoration:underline}
-.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
-nav{position:sticky;top:0;z-index:10;background:rgba(11,16,32,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-nav .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:14px;padding-bottom:14px}
-.logo{font-weight:800;font-size:1.1rem;color:var(--text)}
-.logo span{color:var(--accent)}
-.links{display:flex;gap:22px;flex-wrap:wrap}
-.links a{color:var(--muted);font-size:.95rem}
-.links a:hover{color:var(--text);text-decoration:none}
-.hero{padding:84px 0 64px;background:radial-gradient(900px 420px at 15% 0%,rgba(56,189,248,.22),transparent 60%),radial-gradient(800px 420px at 90% 10%,rgba(167,139,250,.20),transparent 60%)}
-.hero-grid{display:grid;grid-template-columns:1.5fr .8fr;gap:44px;align-items:center}
-.badge{display:inline-block;padding:5px 14px;border:1px solid var(--line);border-radius:999px;color:var(--green);font-size:.85rem;margin-bottom:18px;background:rgba(52,211,153,.08)}
-h1{font-size:clamp(2.2rem,5vw,3.4rem);line-height:1.12;margin-bottom:14px}
-h1 .grad{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
-.sub{font-size:1.2rem;color:var(--muted);margin-bottom:12px}
-.loc{color:var(--muted);margin-bottom:28px}
-.btns{display:flex;gap:14px;flex-wrap:wrap}
-.btn{display:inline-block;padding:12px 24px;border-radius:12px;font-weight:700}
-.btn-p{background:linear-gradient(90deg,var(--accent),var(--accent2));color:#081020}
-.btn-p:hover{text-decoration:none;opacity:.92}
-.btn-s{border:1px solid var(--line);color:var(--text)}
-.btn-s:hover{text-decoration:none;border-color:var(--accent)}
-.photo{text-align:center}
-.photo img{width:min(300px,80vw);aspect-ratio:1;object-fit:cover;border-radius:28px;border:3px solid var(--line);box-shadow:0 24px 60px rgba(0,0,0,.45)}
-.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:52px}
-.stat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;text-align:center}
-.stat b{display:block;font-size:1.5rem;color:var(--accent)}
-.stat span{color:var(--muted);font-size:.88rem}
-section{padding:64px 0}
-section.alt{background:var(--bg2)}
-h2{font-size:1.9rem;margin-bottom:8px}
-.kicker{color:var(--accent);font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:.8rem;margin-bottom:8px}
-.lead{color:var(--muted);max-width:760px;margin-bottom:30px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px}
-.card h3{margin-bottom:8px;font-size:1.12rem}
-.card p{color:var(--muted);font-size:.96rem}
-.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
-.tag{font-size:.8rem;padding:4px 12px;border-radius:999px;background:rgba(56,189,248,.12);color:var(--accent);border:1px solid rgba(56,189,248,.35)}
-.skills{display:flex;flex-wrap:wrap;gap:10px}
-.skill{padding:9px 18px;border-radius:999px;background:var(--card);border:1px solid var(--line);font-weight:600}
-.skill:hover{border-color:var(--accent);color:var(--accent)}
-.proj{overflow:hidden;padding:0}
-.proj img{width:100%;height:190px;object-fit:cover;display:block}
-.proj .body{padding:22px}
-.proj .cover{height:190px;display:flex;align-items:center;justify-content:center;font-size:1.6rem;font-weight:800;color:#fff;text-align:center;padding:20px}
-.timeline{display:grid;gap:18px}
-.job{display:grid;grid-template-columns:190px 1fr;gap:22px}
-.when{color:var(--accent);font-weight:700}
-.company{color:var(--muted)}
-ul{margin:8px 0 0 18px;color:var(--muted)}
-.contact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
-.contact-grid .card{text-align:center}
-.contact-grid .icon{font-size:1.7rem;margin-bottom:8px}
-footer{padding:34px 0;border-top:1px solid var(--line);color:var(--muted);text-align:center}
-@media(max-width:760px){.hero-grid{grid-template-columns:1fr}.photo{order:-1}.stats{grid-template-columns:repeat(2,1fr)}.job{grid-template-columns:1fr}.links{display:none}}
+body{font-family:'Space Grotesk',system-ui,sans-serif;background:var(--paper);color:var(--ink);line-height:1.6;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.5;background-image:radial-gradient(#17203a22 1px,transparent 1px);background-size:26px 26px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px;position:relative}
+a{color:var(--teal)}
+nav{position:sticky;top:0;z-index:20;background:rgba(246,241,231,.92);backdrop-filter:blur(8px);border-bottom:2px solid var(--line)}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;padding:14px 22px}
+.logo{font-family:Fraunces,serif;font-weight:900;font-size:1.35rem;color:var(--ink);text-decoration:none}
+.logo em{color:var(--orange);font-style:normal}
+.links{display:flex;gap:20px}
+.links a{color:var(--ink);text-decoration:none;font-weight:500}
+.links a:hover{color:var(--orange)}
+.hero{padding:70px 0 40px}
+.hero-grid{display:grid;grid-template-columns:1.35fr .85fr;gap:50px;align-items:center}
+.hello{font-family:Caveat,cursive;font-size:1.9rem;color:var(--orange);transform:rotate(-2deg);display:inline-block}
+h1{font-family:Fraunces,serif;font-weight:900;font-size:clamp(2.6rem,6vw,4.4rem);line-height:1.04;margin:10px 0 18px}
+h1 .hl{background:linear-gradient(transparent 62%,var(--yellow) 62%);padding:0 4px}
+h1 .it{font-style:italic;font-weight:600;color:var(--teal)}
+.lede{font-size:1.18rem;color:var(--muted);max-width:620px;margin-bottom:26px}
+.lede b{color:var(--ink)}
+.btns{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.btn{display:inline-block;padding:13px 26px;border:2px solid var(--line);border-radius:999px;font-weight:700;text-decoration:none;color:var(--ink);background:var(--card);box-shadow:4px 4px 0 var(--line);transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--line)}
+.btn-main{background:var(--orange);color:#fff}
+.open{display:inline-flex;gap:8px;align-items:center;font-weight:700;color:var(--teal)}
+.dot{width:11px;height:11px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 0 #22c55e88;animation:pulse 1.8s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 9px transparent}100%{box-shadow:0 0 0 0 transparent}}
+.polaroid{background:#fff;padding:14px 14px 52px;border:2px solid var(--line);box-shadow:8px 10px 0 rgba(23,32,58,.9);transform:rotate(3deg);position:relative;max-width:360px;margin:0 auto}
+.polaroid img{width:100%;aspect-ratio:4/4.4;object-fit:cover;display:block;filter:saturate(1.05)}
+.polaroid figcaption{font-family:Caveat,cursive;font-size:1.55rem;text-align:center;margin-top:12px}
+.tape{position:absolute;top:-16px;left:50%;transform:translateX(-50%) rotate(-4deg);background:rgba(255,197,61,.75);padding:5px 34px;font-size:.8rem;font-weight:700;letter-spacing:.08em}
+.marquee{border-top:2px solid var(--line);border-bottom:2px solid var(--line);background:var(--yellow);overflow:hidden;white-space:nowrap;padding:10px 0;font-weight:700;transform:rotate(-1deg) scale(1.02);margin:44px 0 10px}
+.marquee div{display:inline-block;animation:scroll 26s linear infinite}
+@keyframes scroll{to{transform:translateX(-50%)}}
+section{padding:66px 0}
+.kicker{font-family:Caveat,cursive;font-size:1.6rem;color:var(--orange)}
+h2{font-family:Fraunces,serif;font-weight:900;font-size:clamp(2rem,4vw,2.9rem);line-height:1.1;margin-bottom:14px}
+.sub{color:var(--muted);max-width:700px;margin-bottom:34px;font-size:1.05rem}
+.numbers{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.num{border:2px solid var(--line);border-radius:18px;padding:22px;background:var(--card);box-shadow:5px 5px 0 var(--line)}
+.num:nth-child(2){background:#ffe9e2;transform:rotate(-1deg)}
+.num:nth-child(3){background:#e0f2f1;transform:rotate(1deg)}
+.num:nth-child(4){background:#fff3cf}
+.num b{font-family:Fraunces,serif;font-size:2.3rem;display:block}
+.num span{color:var(--muted)}
+.bars{display:grid;gap:16px;max-width:780px}
+.bar-row{display:grid;grid-template-columns:170px 1fr 52px;gap:14px;align-items:center;font-weight:600}
+.track{height:20px;border:2px solid var(--line);border-radius:999px;background:#fff;overflow:hidden}
+.fill{height:100%;border-radius:999px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.chip{border:2px solid var(--line);background:var(--card);border-radius:999px;padding:7px 16px;font-weight:600;box-shadow:3px 3px 0 var(--line)}
+.chip:nth-child(odd){transform:rotate(-1deg)}
+.case{display:grid;grid-template-columns:1.05fr .95fr;gap:38px;align-items:center;margin-bottom:64px}
+.case.flip{direction:rtl}.case.flip>*{direction:ltr}
+.shot{border:2px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:8px 8px 0 var(--line);background:#fff}
+.shot img{width:100%;display:block;aspect-ratio:16/9.5;object-fit:cover;object-position:top}
+.shot figcaption{padding:10px 16px;font-family:Caveat,cursive;font-size:1.3rem;border-top:2px solid var(--line);background:var(--card)}
+.case h3{font-family:Fraunces,serif;font-size:2rem;margin-bottom:10px}
+.case p{color:var(--muted);margin-bottom:14px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 20px}
+.tag{font-size:.82rem;font-weight:700;padding:4px 12px;border-radius:999px;border:2px solid var(--line);background:#fff}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:8px}
+.gallery img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top;border:2px solid var(--line);border-radius:14px;box-shadow:4px 4px 0 var(--line)}
+.gallery img:nth-child(2){transform:rotate(1.2deg)}
+.mini-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.mini{border:2px solid var(--line);border-radius:20px;padding:26px;background:var(--card);box-shadow:6px 6px 0 var(--line)}
+.mini h3{font-family:Fraunces,serif;font-size:1.4rem;margin-bottom:8px}
+.mini p{color:var(--muted)}
+.tl{border-left:3px dashed var(--ink);margin-left:8px;padding-left:34px;display:grid;gap:34px}
+.tl-item{position:relative}
+.tl-item::before{content:"";position:absolute;left:-46px;top:6px;width:20px;height:20px;border-radius:50%;background:var(--orange);border:3px solid var(--line)}
+.tl-item:nth-child(2)::before{background:var(--teal)}
+.when{font-weight:700;color:var(--orange)}
+.tl-item h3{font-family:Fraunces,serif;font-size:1.45rem}
+.tl-item p,.tl-item li{color:var(--muted)}
+ul{margin-left:18px}
+.certs{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.cert{border:2px solid var(--line);border-radius:16px;padding:20px;background:var(--card);box-shadow:4px 4px 0 var(--line)}
+.cert:nth-child(3n+2){transform:rotate(-.8deg);background:#e0f2f1}
+.cert:nth-child(3n){transform:rotate(.8deg);background:#fff3cf}
+.cert b{display:block;margin-bottom:4px}
+.cert span{color:var(--muted);font-size:.92rem}
+.contact{background:var(--ink);color:var(--paper);border-radius:28px;padding:52px 44px;position:relative;overflow:hidden}
+.contact h2{color:#fff}
+.contact .sub{color:#c6cbe4}
+.contact .btn{box-shadow:4px 4px 0 #000}
+footer{padding:34px 0 44px;text-align:center;color:var(--muted)}
+.note{font-family:Caveat,cursive;font-size:1.45rem;color:var(--orange)}
+@media(max-width:820px){.hero-grid,.case{grid-template-columns:1fr}.numbers{grid-template-columns:repeat(2,1fr)}.mini-grid{grid-template-columns:1fr}.links{display:none}.bar-row{grid-template-columns:120px 1fr 44px}.gallery{grid-template-columns:1fr 1fr}}
 </style>
 </head>
 <body>
 <nav><div class="wrap">
-<a class="logo" href="#home">Dashwanth<span>.</span></a>
-<div class="links">
-<a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a>
-<a href="#experience">Experience</a><a href="#education">Education</a><a href="#contact">Contact</a>
-</div>
+<a class="logo" href="#top">Dashwanth<em>.</em></a>
+<div class="links"><a href="#work">Work</a><a href="#skills">Skills</a><a href="#journey">Journey</a><a href="#certs">Certificates</a><a href="#contact">Contact</a></div>
 </div></nav>
 
-<header class="hero" id="home"><div class="wrap">
+<header class="hero" id="top"><div class="wrap">
 <div class="hero-grid">
 <div>
-<span class="badge">● Open to work — can join immediately</span>
-<h1>Hi, I'm Dashwanth Raj P<br><span class="grad">Data Analyst &amp; Junior Data Scientist</span></h1>
-<p class="sub">Python · SQL · Power BI · Machine Learning</p>
-<p class="loc">📍 Hyderabad, Telangana, India</p>
+<span class="hello">hey, I'm Dashwanth 👋</span>
+<h1>I turn messy data into <span class="hl">clear answers</span> — and build <span class="it">AI products</span> around them.</h1>
+<p class="lede"><b>Data Analyst &amp; Junior Data Scientist</b> from Hyderabad. B.Tech CSE (Data Science), MVSR '26. Two internships, real projects, and a habit of shipping things people can actually click.</p>
 <div class="btns">
-<a class="btn btn-p" href="#projects">View Projects</a>
-<a class="btn btn-s" href="#contact">Contact Me</a>
-<a class="btn btn-s" href="https://github.com/Dashwanth-raj" target="_blank" rel="noopener">GitHub</a>
-<a class="btn btn-s" href="https://www.linkedin.com/in/dashwanth-raj-909507223" target="_blank" rel="noopener">LinkedIn</a>
+<a class="btn btn-main" href="#work">See my work ↓</a>
+<a class="btn" href="https://github.com/Dashwanth-raj" target="_blank" rel="noopener">GitHub</a>
+<a class="btn" href="https://www.linkedin.com/in/dashwanth-raj-909507223" target="_blank" rel="noopener">LinkedIn</a>
+<span class="open"><span class="dot"></span> Open to work · joins immediately</span>
 </div>
 </div>
-<div class="photo"><img src="dp.jpg" alt="Dashwanth Raj P"></div>
+<figure class="polaroid">
+<span class="tape">HYDERABAD, IN</span>
+<img src="dp.jpg" alt="Dashwanth Raj P">
+<figcaption>that's me — data person, builder</figcaption>
+</figure>
 </div>
-<div class="stats">
-<div class="stat"><b>2026</b><span>B.Tech CSE (Data Science)</span></div>
-<div class="stat"><b>7.56</b><span>CGPA / 10</span></div>
-<div class="stat"><b>2</b><span>Internships</span></div>
-<div class="stat"><b>7</b><span>Certifications</span></div>
+
+<div class="marquee"><div>PYTHON ✦ SQL ✦ POWER BI ✦ MACHINE LEARNING ✦ EXCEL ✦ FLASK ✦ REACT ✦ FIREBASE ✦ DATA ANALYSIS ✦ PYTHON ✦ SQL ✦ POWER BI ✦ MACHINE LEARNING ✦ EXCEL ✦ FLASK ✦ REACT ✦ FIREBASE ✦ DATA ANALYSIS ✦&nbsp;</div></div>
+
+<div class="numbers">
+<div class="num"><b>7.56</b><span>CGPA, B.Tech CSE (Data Science)</span></div>
+<div class="num"><b>2</b><span>internships — data + AI/web</span></div>
+<div class="num"><b>100+</b><span>QR codes deployed across two real venues</span></div>
+<div class="num"><b>7</b><span>certifications, incl. ISRO hackathon</span></div>
 </div>
 </div></header>
 
-<section id="about"><div class="wrap">
-<p class="kicker">About</p><h2>Turning data into decisions</h2>
-<p class="lead">B.Tech Computer Science and Engineering (Data Science) graduate from MVSR Engineering College, Hyderabad (2026). I'm looking for Data Analyst, Junior Data Scientist and Applied AI roles in Hyderabad, and I can join immediately.</p>
-<p class="lead">I've interned in data analysis at Cognifyz and in Web Development &amp; AI at Osmania TBI. I work with Python, SQL, Power BI and machine learning, and build full-stack AI products with React, Flask and Firebase — from an AI travel planner to a forensic face-identification system.</p>
-</div></section>
+<section id="work"><div class="wrap">
+<span class="kicker">selected work</span>
+<h2>Things I've built</h2>
+<p class="sub">Not tutorial clones — a travel planner people can plan trips with, and a forensic tool that turns sketches into matches.</p>
 
-<section class="alt" id="skills"><div class="wrap">
-<p class="kicker">Skills</p><h2>What I work with</h2>
-<p class="lead">Core tools across data analysis, machine learning and web development.</p>
-<div class="skills">
-<span class="skill">Python</span><span class="skill">SQL</span><span class="skill">MySQL</span>
-<span class="skill">Power BI</span><span class="skill">Excel</span><span class="skill">Machine Learning</span>
-<span class="skill">Data Analysis</span><span class="skill">Flask</span><span class="skill">React</span>
-<span class="skill">TypeScript</span><span class="skill">JavaScript</span><span class="skill">HTML</span>
-<span class="skill">CSS</span><span class="skill">Firebase</span><span class="skill">Firestore</span>
-<span class="skill">Git</span><span class="skill">GitHub</span>
-</div>
-</div></section>
-
-<section id="projects"><div class="wrap">
-<p class="kicker">Projects</p><h2>Featured work</h2>
-<p class="lead">Selected projects — code and details on GitHub.</p>
-<div class="grid">
-<div class="card proj">
+<div class="case">
+<figure class="shot">
 <img src="https://github.com/user-attachments/assets/bd748d5a-788c-4bb2-8c27-7a5de33f9e64" alt="Voyage AI landing page">
-<div class="body">
-<h3>Voyage AI — AI-Based Travel Planner</h3>
-<p>AI travel planner using the Gemini API with structured prompts and validated trip inputs, Google Maps/Places APIs, Firebase sign-in and Firestore itinerary storage.</p>
+<figcaption>Voyage AI — plan a trip in seconds ✈️</figcaption>
+</figure>
+<div>
+<h3>Voyage AI</h3>
+<p>An AI travel planner: tell it where and when, get a structured itinerary back. Gemini API with carefully designed prompts and validated inputs, Google Maps/Places for real places, Firebase sign-in, and trips saved to Firestore.</p>
+<p><b>My favourite detail:</b> the itinerary isn't a wall of AI text — it's structured data the app can render, save and reopen.</p>
 <div class="tags"><span class="tag">Gemini API</span><span class="tag">React</span><span class="tag">Firebase</span><span class="tag">Maps API</span></div>
-<p style="margin-top:14px"><a href="https://github.com/Dashwanth-raj/AI-Based-Travel-Planner" target="_blank" rel="noopener">View on GitHub →</a></p>
-</div></div>
+<a class="btn" href="https://github.com/Dashwanth-raj/AI-Based-Travel-Planner" target="_blank" rel="noopener">Code on GitHub →</a>
+</div>
+</div>
+<div class="gallery">
+<img src="https://github.com/user-attachments/assets/cb8ad0c3-3b28-4f8a-a3f2-5302a6315f46" alt="Voyage AI trip planning form">
+<img src="https://github.com/user-attachments/assets/f49ea472-9db4-4c50-bdf0-05ab7b064bae" alt="Voyage AI saved trips">
+<img src="https://github.com/user-attachments/assets/62945b65-d71a-4600-bcc5-e035e8b18fe8" alt="Voyage AI Paris itinerary">
+</div>
+<p class="note" style="margin:14px 0 60px">↑ real screenshots from the app, not mockups</p>
 
-<div class="card proj">
-<div class="cover" style="background:linear-gradient(135deg,#311b92,#d81b60)">Deep Sketch</div>
-<div class="body">
-<h3>Deep Sketch — Intelligent Face Identification</h3>
-<p>Flask forensic face-analysis platform: composite-sketch builder, photo-to-sketch workflow, computer-vision features, face embeddings and similarity ranking. Paper submitted to ICACECS 2026.</p>
-<div class="tags"><span class="tag">Python</span><span class="tag">Flask</span><span class="tag">OpenCV</span><span class="tag">Embeddings</span></div>
-<p style="margin-top:14px"><a href="https://github.com/Dashwanth-raj/deepSketch" target="_blank" rel="noopener">View on GitHub →</a></p>
-</div></div>
+<div class="case flip">
+<figure class="shot">
+<img src="https://raw.githubusercontent.com/Dashwanth-raj/deepSketch/main/static/img/bgforensic3.png" alt="Deep Sketch facial recognition visual">
+<figcaption>Deep Sketch — from sketch to suspect 🕵️</figcaption>
+</figure>
+<div>
+<h3>Deep Sketch</h3>
+<p>A forensic face-identification platform built with Flask: build a composite sketch, or upload a photo, and the system ranks likely matches using computer-vision features and face embeddings.</p>
+<p><b>Proud of this one:</b> our research paper on it was submitted to <b>ICACECS 2026</b>.</p>
+<div class="tags"><span class="tag">Python</span><span class="tag">Flask</span><span class="tag">OpenCV</span><span class="tag">Face embeddings</span></div>
+<a class="btn" href="https://github.com/Dashwanth-raj/deepSketch" target="_blank" rel="noopener">Code on GitHub →</a>
+</div>
+</div>
 
-<div class="card proj">
-<div class="cover" style="background:linear-gradient(135deg,#0d47a1,#009688)">BDL Security App</div>
-<div class="body">
-<h3>Bharat Dynamics Limited — Security Management</h3>
-<p>Vehicle entry/exit workflow with manual fallback and local vehicle logs for security management.</p>
+<div class="mini-grid">
+<div class="mini">
+<h3>🛡️ BDL Security Management App</h3>
+<p>Vehicle entry/exit workflow for Bharat Dynamics Limited, with manual fallback and local vehicle logs.</p>
 <div class="tags"><span class="tag">React</span><span class="tag">Node</span><span class="tag">MongoDB</span></div>
-<p style="margin-top:14px"><a href="https://github.com/Dashwanth-raj/Security-Management" target="_blank" rel="noopener">View on GitHub →</a></p>
-</div></div>
-
-<div class="card proj">
-<div class="cover" style="background:linear-gradient(135deg,#004d40,#38bdf8)">Churn Prediction</div>
-<div class="body">
-<h3>Telecom Churn Prediction</h3>
-<p>Machine learning model to predict telecom customer churn from usage and account data.</p>
-<div class="tags"><span class="tag">Python</span><span class="tag">Machine Learning</span><span class="tag">Data Analysis</span></div>
-<p style="margin-top:14px"><a href="https://github.com/Dashwanth-raj/telecom-churn-prediction" target="_blank" rel="noopener">View on GitHub →</a></p>
-</div></div>
+<a href="https://github.com/Dashwanth-raj/Security-Management" target="_blank" rel="noopener">GitHub →</a>
+</div>
+<div class="mini">
+<h3>📉 Telecom Churn Prediction</h3>
+<p>Machine learning model predicting which telecom customers are about to leave, from usage and account data.</p>
+<div class="tags"><span class="tag">Python</span><span class="tag">ML</span><span class="tag">Data analysis</span></div>
+<a href="https://github.com/Dashwanth-raj/telecom-churn-prediction" target="_blank" rel="noopener">GitHub →</a>
+</div>
 </div>
 </div></section>
 
-<section class="alt" id="experience"><div class="wrap">
-<p class="kicker">Experience</p><h2>Internships</h2>
-<div class="timeline">
-<div class="card job">
-<div class="when">Sep – Oct 2026</div>
-<div><h3>Data Analysis Intern</h3><p class="company">Cognifyz</p>
-<ul><li>Data analysis work with Python, SQL, Excel and Power BI.</li></ul></div>
+<section id="skills"><div class="wrap">
+<span class="kicker">toolbox</span>
+<h2>What I reach for</h2>
+<p class="sub">Data first, then the web stack to ship it.</p>
+<div class="bars">
+<div class="bar-row"><span>Python</span><div class="track"><div class="fill" style="width:88%;background:var(--orange)"></div></div><span>core</span></div>
+<div class="bar-row"><span>SQL / MySQL</span><div class="track"><div class="fill" style="width:82%;background:var(--teal)"></div></div><span>core</span></div>
+<div class="bar-row"><span>Power BI</span><div class="track"><div class="fill" style="width:80%;background:var(--yellow)"></div></div><span>core</span></div>
+<div class="bar-row"><span>Excel</span><div class="track"><div class="fill" style="width:84%;background:var(--pink)"></div></div><span>core</span></div>
+<div class="bar-row"><span>Machine Learning</span><div class="track"><div class="fill" style="width:76%;background:#7c6ff0"></div></div><span>strong</span></div>
+<div class="bar-row"><span>React / Flask</span><div class="track"><div class="fill" style="width:74%;background:#22c55e"></div></div><span>strong</span></div>
 </div>
-<div class="card job">
-<div class="when">May – Jun 2025</div>
-<div><h3>Web Development &amp; AI Intern</h3><p class="company">Osmania TBI, Hyderabad</p>
+<div class="chips">
+<span class="chip">TypeScript</span><span class="chip">JavaScript</span><span class="chip">HTML</span><span class="chip">CSS</span>
+<span class="chip">Firebase</span><span class="chip">Firestore</span><span class="chip">Git</span><span class="chip">GitHub</span>
+<span class="chip">OpenCV</span><span class="chip">Gemini API</span>
+</div>
+</div></section>
+
+<section id="journey"><div class="wrap">
+<span class="kicker">the journey so far</span>
+<h2>Experience &amp; education</h2>
+<div class="tl">
+<div class="tl-item">
+<span class="when">Sep – Oct 2026</span>
+<h3>Data Analysis Intern · Cognifyz</h3>
+<p>Data analysis with Python, SQL, Excel and Power BI.</p>
+</div>
+<div class="tl-item">
+<span class="when">May – Jun 2025</span>
+<h3>Web Development &amp; AI Intern · Osmania TBI</h3>
 <ul>
-<li>Four-member team built "Easy Navigation with QR" for campus navigation.</li>
-<li>Python automation converting Excel location data into mobile-friendly webpages with search and Google Maps links.</li>
-<li>Generated 100+ location-linked QR codes; deployed at Osmania University and Nehru Zoological Park.</li>
-</ul></div>
+<li>Four-member team built <b>Easy Navigation with QR</b> for campus wayfinding.</li>
+<li>Python automation turned Excel location data into mobile-friendly pages with search + Google Maps links.</li>
+<li>100+ QR codes, deployed at Osmania University and Nehru Zoological Park.</li>
+</ul>
+</div>
+<div class="tl-item">
+<span class="when">2022 – 2026</span>
+<h3>B.Tech CSE (Data Science) · MVSR Engineering College</h3>
+<p>CGPA 7.56/10 · CSI-MVSRREC member · SAMVAD event coordinator · Osmania TBI merit certificate</p>
+</div>
+<div class="tl-item">
+<span class="when">Before that</span>
+<h3>Chaitanya Junior College · Neelkanth Vidyapeeth</h3>
+<p>Intermediate 94.7% (2022) · CBSE 74.6% (2020)</p>
 </div>
 </div>
 </div></section>
 
-<section id="education"><div class="wrap">
-<p class="kicker">Education</p><h2>Background</h2>
-<div class="grid">
-<div class="card"><h3>B.Tech, CSE (Data Science)</h3><p>MVSR Engineering College, Hyderabad<br>2022 – 2026 · CGPA 7.56/10</p></div>
-<div class="card"><h3>Intermediate</h3><p>Chaitanya Junior College, Hyderabad<br>2022 · 94.7%</p></div>
-<div class="card"><h3>CBSE</h3><p>Neelkanth Vidyapeeth International School, Hyderabad<br>2020 · 74.6%</p></div>
-</div>
-<h2 style="margin-top:44px">Certifications</h2>
-<div class="grid" style="margin-top:18px">
-<div class="card"><p><b>ReactJS</b><br>Infosys Springboard · Apr 2025</p></div>
-<div class="card"><p><b>Bharatiya Antariksh Hackathon 2025</b><br>ISRO · Sep 2025</p></div>
-<div class="card"><p><b>Duolingo English Test — 125</b><br>Duolingo · Oct 2025</p></div>
-<div class="card"><p><b>Career Skills in Data Analytics</b><br>LinkedIn Learning</p></div>
-<div class="card"><p><b>Data Engineering</b><br>AWS Academy</p></div>
-<div class="card"><p><b>Cloud Foundations</b><br>AWS Academy</p></div>
-<div class="card"><p><b>Front-End Development (HTML)</b><br>Great Learning Academy</p></div>
-</div>
-<p class="lead" style="margin-top:24px">Honors: Osmania TBI merit certificate · SAMVAD event coordinator · CSI-MVSRREC member</p>
-</div></section>
-
-<section class="alt" id="contact"><div class="wrap">
-<p class="kicker">Contact</p><h2>Let's talk</h2>
-<p class="lead">Open to Data Analyst, Junior Data Scientist and Applied AI roles in Hyderabad. I can join immediately.</p>
-<div class="contact-grid">
-<div class="card"><div class="icon">✉️</div><h3>Email</h3><p><a href="mailto:dashwanthraj004@gmail.com">dashwanthraj004@gmail.com</a></p></div>
-<div class="card"><div class="icon">📞</div><h3>Phone</h3><p><a href="tel:+917660944899">+91 7660944899</a></p></div>
-<div class="card"><div class="icon">💼</div><h3>LinkedIn</h3><p><a href="https://www.linkedin.com/in/dashwanth-raj-909507223" target="_blank" rel="noopener">dashwanth-raj-909507223</a></p></div>
-<div class="card"><div class="icon">🐙</div><h3>GitHub</h3><p><a href="https://github.com/Dashwanth-raj" target="_blank" rel="noopener">Dashwanth-raj</a></p></div>
+<section id="certs"><div class="wrap">
+<span class="kicker">proof of work</span>
+<h2>Certifications</h2>
+<div class="certs">
+<div class="cert"><b>ReactJS</b><span>Infosys Springboard · Apr 2025</span></div>
+<div class="cert"><b>Bharatiya Antariksh Hackathon 2025</b><span>ISRO · Sep 2025</span></div>
+<div class="cert"><b>Duolingo English Test — 125</b><span>Duolingo · Oct 2025</span></div>
+<div class="cert"><b>Career Skills in Data Analytics</b><span>LinkedIn Learning</span></div>
+<div class="cert"><b>Data Engineering</b><span>AWS Academy</span></div>
+<div class="cert"><b>Cloud Foundations</b><span>AWS Academy</span></div>
+<div class="cert"><b>Front-End Development (HTML)</b><span>Great Learning Academy</span></div>
 </div>
 </div></section>
 
-<footer><div class="wrap">© <span id="year"></span> Dashwanth Raj P · Hyderabad, India</div></footer>
+<section id="contact"><div class="wrap">
+<div class="contact">
+<span class="kicker">say hello</span>
+<h2>Have a role, a dataset,<br>or just a good problem?</h2>
+<p class="sub">I'm looking for Data Analyst, Junior Data Scientist and Applied AI roles in Hyderabad — and I can start immediately.</p>
+<div class="btns">
+<a class="btn btn-main" href="mailto:dashwanthraj004@gmail.com">dashwanthraj004@gmail.com</a>
+<a class="btn" href="tel:+917660944899">+91 7660944899</a>
+<a class="btn" href="https://www.linkedin.com/in/dashwanth-raj-909507223" target="_blank" rel="noopener">LinkedIn</a>
+<a class="btn" href="https://github.com/Dashwanth-raj" target="_blank" rel="noopener">GitHub</a>
+</div>
+</div>
+</div></section>
+
+<footer><div class="wrap">
+<p class="note">built by hand, fuelled by chai ☕</p>
+<p>© <span id="year"></span> Dashwanth Raj P · Hyderabad, India</p>
+</div></footer>
 <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
 </body>
 </html>
